@@ -1,0 +1,48 @@
+=================================================
+   ANALIZADOR DE INTENSIDAD ARITMÉTICA (ArithInt)
+=================================================
+PROGRAMA: bt.B
+Hilos totales detectados: 4
+
+Características de la máquina (Roofline):
+  Pico de Cómputo: 25.6 GFLOPs/s
+  Ancho de Banda:  32 GB/s
+  Ridge Point:     0.8 FLOPs/Byte
+=================================================
+>>> HILO [0]
+  Instrucciones Totales: 416753887095
+  Operaciones FLOPs:     170271059216
+  Tráfico de Memoria:    561019477531 Bytes
+  Intensidad Aritmética: 0.303503 FLOPs/Byte
+  Diagnóstico:           MEMORY-BOUND (I < ridge point: limitado por ancho de banda)
+
+>>> HILO [1]
+  Instrucciones Totales: 418560751138
+  Operaciones FLOPs:     170271057427
+  Tráfico de Memoria:    562050293578 Bytes
+  Intensidad Aritmética: 0.302946 FLOPs/Byte
+  Diagnóstico:           MEMORY-BOUND (I < ridge point: limitado por ancho de banda)
+
+>>> HILO [2]
+  Instrucciones Totales: 419563099483
+  Operaciones FLOPs:     170271057427
+  Tráfico de Memoria:    562623063768 Bytes
+  Intensidad Aritmética: 0.302638 FLOPs/Byte
+  Diagnóstico:           MEMORY-BOUND (I < ridge point: limitado por ancho de banda)
+
+>>> HILO [3]
+  Instrucciones Totales: 419211090606
+  Operaciones FLOPs:     170183408593
+  Tráfico de Memoria:    561878064901 Bytes
+  Intensidad Aritmética: 0.302883 FLOPs/Byte
+  Diagnóstico:           MEMORY-BOUND (I < ridge point: limitado por ancho de banda)
+
+=================================================
+   RESUMEN GLOBAL DEL BENCHMARK (ROOFLINE)      
+=================================================
+Total Instrucciones Globales: 1674088828322
+Total FLOPs Globales:         680996582663
+Total Bytes Transferidos:     2247570899778 Bytes
+Intensidad Aritmética Global: 0.302992 FLOPs/Byte
+DIAGNÓSTICO FINAL:            MEMORY-BOUND (I < ridge point: limitado por ancho de banda)
+=================================================
